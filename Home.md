@@ -9,7 +9,7 @@ To get started with Firefliis, follow these steps:
 
 Clone the Firefliis repository from GitHub to your local machine.
 
-git clone https://github.com/your-username/firefliis.git
+git clone https://github.com/firefliis/firefliis.git
 
 cd firefliis
 npm install
