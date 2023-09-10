@@ -45,6 +45,6 @@ FAQ
 Have questions about Firefliis? Check out our [FAQ](https://chat.openai.com/FAQ.md) for answers to common queries.
 
 License
-Firefliis is open-source software released under the [MIT License](https://chat.openai.com/LICENSE.md).
+Firefliis is open-source software released under the [Apache License]
 
 Feel free to adapt and expand this template to fit the specific details of your project. You can create separate Markdown files for each section and link them in the table of contents for better organization. Additionally, make sure to replace placeholders like "your-username" with your actual GitHub username and customize the content as needed to accurately represent your project.
